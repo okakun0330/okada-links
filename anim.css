@@ -88,24 +88,9 @@
 .card .tx{font-size:1rem;color:var(--ink);margin:0}
 .stats .dots{border:0;padding:0;border-radius:0}
 
-/* bright marker-pen accents; text stays black */
-:root{--acc:#ffcc1f}
-.t-actor,.card[href="actor.html"]{--acc:#4d8dff}
-.t-drama,.card[href="drama.html"]{--acc:#ff6b4a}
-.t-hopping-berry,.card[href="hopping-berry.html"]{--acc:#ff5fa8}
-.t-video,.card[href="video.html"]{--acc:#14c7b0}
-.t-games,.card[href="games.html"]{--acc:#a675ff}
-.card .tx b,.page>h1,.stats b,.price-box b,.hero h1{display:table;background:linear-gradient(color-mix(in srgb,var(--acc) 45%,#fff),color-mix(in srgb,var(--acc) 45%,#fff)) no-repeat 0 88%/100% .42em;padding:0 3px;transition:background-size .7s cubic-bezier(.2,.8,.2,1) .35s}
+/* one bright yellow, only as a marker pen on names, page titles and big numbers */
+:root{--mark:#ffe14d}
+.page>h1,.stats b,.price-box b,.hero h1{display:table;background:linear-gradient(var(--mark),var(--mark)) no-repeat 0 88%/100% .42em;padding:0 3px;transition:background-size .7s cubic-bezier(.2,.8,.2,1) .35s}
 .stats b,.price-box b,.hero h1{margin-left:auto;margin-right:auto}
-.js .card:not(.in) .tx b,.js .page>h1:not(.in),.js .stats>div:not(.in) b,.js .price-box:not(.in) b,.js .hero h1:not(.in){background-size:0 .42em}
-.progress{background:linear-gradient(90deg,#4d8dff,#14c7b0,#ffcc1f,#ff6b4a,#ff5fa8,#a675ff)}
-.steps li.in::before{background:var(--acc);border-color:var(--acc);color:#111}
-.steps li:not(:last-child)::after{background:var(--acc)}
-.meter i,.eq i{background:var(--acc)}
-.dots i.on{background:var(--acc);border-color:var(--acc)}
-.map .p1{stroke:#ff6b4a}.map .p2{stroke:#14c7b0}.map .p3{stroke:#a675ff}
-.map .p1,.map .p2,.map .p3{stroke-width:2.5}
-.map .n1 rect{fill:#ffe3dc;stroke:none}.map .n2 rect{fill:#d3f6f1;stroke:none}.map .n3 rect{fill:#ece2ff;stroke:none}
-.map .core{fill:#ffcc1f;stroke:none}.map .w{fill:#111}
-.map .p0{stroke:#ffcc1f;stroke-width:2.5}
-.dots+span{display:inline-block}.dots+span::first-letter{color:var(--acc)}
+.js .page>h1:not(.in),.js .stats>div:not(.in) b,.js .price-box:not(.in) b,.js .hero h1:not(.in){background-size:0 .42em}
+.map .core{fill:var(--mark);stroke:none}.map .w{fill:#111}
